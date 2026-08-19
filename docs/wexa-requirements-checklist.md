@@ -1,0 +1,28 @@
+# Wexa Requirements Checklist
+
+- [x] Thoughtful graph data model
+- [x] Labeled nodes
+- [x] Typed relationships
+- [x] Properties
+- [x] Graph model diagram
+- [x] Realistic seed data
+- [x] Seed script
+- [x] Multi-hop traversal
+- [x] Relationally awkward graph query
+- [x] Parameterized Cypher
+- [x] Official Neo4j driver
+- [ ] Functional web application
+- [ ] Non-technical-user-friendly UI
+- [x] Loading states
+- [x] Empty states
+- [x] Error states
+- [x] Environment variables
+- [x] No credentials committed
+- [x] Graceful database error handling
+- [x] README
+- [x] Why graph database section
+- [x] Setup instructions
+- [x] Main query explanations
+- [ ] Screenshots section
+- [ ] Hosted demo preparation
+- [ ] Screen recording preparation
